@@ -7,4 +7,4 @@
  3. Run ```npm install```
  4. Run the ```server.js``` under PM2 or your favorite process manager
 
-**Note** - If you can't or don't want to run your own server, feel free to use my shared one at ```wss://shared.robotictheater.com:8080```. Be warned, it comes with no promises or guarantee of uptime.
+**Note** - If you can't or don't want to run your own server, feel free to use my shared one at ```wss://public.protorobotics.com:8080```. Be warned, it comes with no promises or guarantee of uptime.
